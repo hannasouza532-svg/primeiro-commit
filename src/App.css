@@ -1,38 +1,119 @@
-.App {
-  text-align: center;
+body{
+  margin:0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color:#0f172a;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app{
+  text-align:center;
+  padding: 40px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1{
+  color:white;
+  margin-bottom:20px;
+  font-size:32px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.board{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  margin: top 150px;
+
 }
 
-.App-link {
-  color: #61dafb;
+.column{
+  background-color:#1e293b;
+  padding:15px;
+  border-radius:10px;
+  width:260px;
+  min-height:350px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.column h2{
+  color:white;
+  margin-bottom:15px;
+}
+
+/* cores das colunas */
+
+.column:nth-child(1){
+ 
+  background-color:#60a5fa;
+}
+
+.column:nth-child(2){
+  background-color:#3b82f6;
+}
+
+.column:nth-child(3){
+  background-color:#22c55e;
+}
+
+/* cards das tarefas */
+
+.task{
+  background:white;
+  padding:10px;
+  border-radius:6px;
+  margin-bottom:10px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.2);
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.task:hover{
+  transform:scale(1.03);
+}
+
+.task.done{
+  text-decoration:line-through;
+  background:#bbf7d0;
+}
+
+/* input */
+
+input{
+  padding:10px;
+  width:250px;
+  border-radius:5px;
+  border:none;
+  margin-right:10px;
+}
+
+.input-area{
+  margin-top:20px;
+  margin-bottom:50px;
+}
+
+/*  criando botão */
+
+button{
+  padding:10px 15px;
+  border:none;
+  border-radius:5px;
+  background:#22c55e;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#16a34a;
+}
+.task{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.icons{
+  display:flex;
+  gap:10px;
+  cursor:pointer;
+}
+
+.icons svg{
+  font-size:16px;
 }
